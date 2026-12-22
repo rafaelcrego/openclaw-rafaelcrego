@@ -51,7 +51,7 @@ The root of this repository is the agent's `~/.openclaw/workspace` folder.
 | `AGENTS.md` | General rules that come with OpenClaw |
 | `USER.md` | Preferences about the user. Empty for now |
 | `memory/` | Four chats: identity, greeting rule, greeting check and test |
-| `screenshots/` | The greeting and the test |
+| `screenshots/` | The greeting, the test and this repository page |
 
 ## Limits
 
